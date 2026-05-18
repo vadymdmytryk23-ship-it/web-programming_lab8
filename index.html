@@ -1,15 +1,67 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 <head>
-	<meta charset="utf-8">
-	<title>My application</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 8</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<h1>My application</h1>
-	<h2>More details in the console</h2>
 
-	<script src="SpeakHello.js"></script>
-	<script src="SpeakGoodBye.js"></script>
-	<script src="script.js"></script>
+<header>
+
+    <div class="logo">MySite</div>
+
+    <button class="hamburger" id="hamburger">
+        ☰
+    </button>
+
+    <nav id="navMenu">
+        <a href="#">Home</a>
+        <a href="#">Catalog</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contacts</a>
+    </nav>
+
+</header>
+
+<section class="carousel">
+
+    <div class="slides" id="slides">
+
+        <img src="https://placehold.co/900x400/ff4444/ffffff?text=Slide+1">
+        <img src="https://placehold.co/900x400/4444ff/ffffff?text=Slide+2">
+        <img src="https://placehold.co/900x400/44aa44/ffffff?text=Slide+3">
+
+    </div>
+
+    <button class="prev" id="prev">❮</button>
+    <button class="next" id="next">❯</button>
+
+    <div class="dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+    </div>
+
+</section>
+
+<section class="large-images">
+
+    <img src="https://placehold.co/300x200/orange/white?text=Large+1">
+    <img src="https://placehold.co/300x200/purple/white?text=Large+2">
+    <img src="https://placehold.co/300x200/green/white?text=Large+3">
+
+</section>
+
+<section class="medium-images">
+
+    <img src="https://placehold.co/250x150/red/white?text=Medium+1">
+    <img src="https://placehold.co/250x150/blue/white?text=Medium+2">
+    <img src="https://placehold.co/250x150/black/white?text=Medium+3">
+
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
